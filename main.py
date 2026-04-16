@@ -27,7 +27,7 @@ def display_weather(data):
     weather_list = data.get("weather")
     description = weather_list[0].get("description") if weather_list else "No data"
 
-    print("\n** Weather Info **")
+    print("\n☀️ Weather Info🌙 ")
     print(f"Location: {city_name}, {country}")
     print(f"Temperature: {temperature}")
     print(f"Humidity: {humidity}%")
